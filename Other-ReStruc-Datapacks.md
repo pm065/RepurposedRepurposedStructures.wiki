@@ -14,8 +14,8 @@ Hang on a minute! Why are there two Environmental packs? Well, this official™ 
 - Repurposed Structures Swamp Villages now use Willow wood
 
 ### DEPENDENCIES
-- [Repurposed Structures](curseforge.com/minecraft/mc-mods/repurposed-structures)
-- [Environmental](curseforge.com/minecraft/mc-mods/environmental)
+- [Repurposed Structures](https://curseforge.com/minecraft/mc-mods/repurposed-structures)
+- [Environmental](https://curseforge.com/minecraft/mc-mods/environmental)
 
 
 ## Official Savage and Ravage datapack
@@ -29,8 +29,8 @@ Savage and Ravage modifies the vanilla Pillager Outposts to look a lot nicer. Th
 - Repurposed Structures Outposts are now in the Savage and Ravage style
 
 ### DEPENDENCIES
-- [Repurposed Structures](curseforge.com/minecraft/mc-mods/repurposed-structures)
-- [Savage and Ravage](curseforge.com/minecraft/mc-mods/savage-and-ravage)
+- [Repurposed Structures](https://curseforge.com/minecraft/mc-mods/repurposed-structures)
+- [Savage and Ravage](https://curseforge.com/minecraft/mc-mods/savage-and-ravage)
 
 
 ## Official Ice and Fire datapack
@@ -44,8 +44,8 @@ I admit, I'm not a fan of Ice and Fire, so I don't know much about it. Apparentl
 - Ice and Fire Scriber Houses now spawn in Repurposed Structures Villages.
 
 ### DEPENDENCIES
-- [Repurposed Structures](curseforge.com/minecraft/mc-mods/repurposed-structures)
-- [Ice and Fire](curseforge.com/minecraft/mc-mods/ice-and-fire-dragons)
+- [Repurposed Structures](https://curseforge.com/minecraft/mc-mods/repurposed-structures)
+- [Ice and Fire](https://curseforge.com/minecraft/mc-mods/ice-and-fire-dragons)
 
 
 ## Farlanders datapack
@@ -59,5 +59,5 @@ The Farlanders mod adds several new mobs that look similar to endermen. This dat
 - Farlander mobs now spawn in Warped structures
 
 ### DEPENDENCIES
-- [Repurposed Structures](curseforge.com/minecraft/mc-mods/repurposed-structures)
-- [Farlanders](curseforge.com/minecraft/mc-mods/farlanders)
+- [Repurposed Structures](https://curseforge.com/minecraft/mc-mods/repurposed-structures)
+- [Farlanders](https://curseforge.com/minecraft/mc-mods/farlanders)

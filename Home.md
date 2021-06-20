@@ -13,3 +13,5 @@ This means that it's easy to add support for other mods that manipulate structur
 ReReStruc (excellent name, I know :P) came about after [this issue](https://github.com/TelepathicGrunt/RepurposedStructures/issues/105) was posted on the Repurposed Structures GitHub issues page, asking about [Buzzier Bees](https://www.curseforge.com/minecraft/mc-mods/buzzier-bees) support. I thought, 'why not?' and decided to create a datapack for it myself.
 
 So, without further ado... visit the sidebar for a list of the currently available datapacks!
+
+By the way, you can visit the (almost certainly outdated) curse page [here](https://www.curseforge.com/minecraft/customization/re-re-struc).

@@ -1,4 +1,5 @@
 ### [Home](https://github.com/pm065/RepurposedRepurposedStructures/wiki)
+### [Other People's Datapacks](https://github.com/pm065/RepurposedRepurposedStructures/wiki/Other-ReStruc-Datapacks)
 ### Packs
 - [Buzzier Villages](https://github.com/pm065/RepurposedRepurposedStructures/wiki/Buzzier-Villages)
 - [Environmentally Friendly]()

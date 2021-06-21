@@ -1,6 +1,5 @@
 # Environmentally Friendly
 This datapack adds support for the Environmental mod!
-
 Download it [here](https://github.com/pm065/RepurposedRepurposedStructures/releases/tag/EnvironmentallyFriendly).
 
 WARNING: THIS DATAPACK PRESUMES YOU HAVE https://github.com/TelepathicGrunt/RepurposedStructures/releases/tag/0.0.1 INSTALLED! If you don't, the majority  of the swamp houses will be oak, not willow! I didn't want to recreate something already done, so I didn't implement that feature here.

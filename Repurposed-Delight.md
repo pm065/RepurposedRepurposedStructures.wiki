@@ -1,9 +1,9 @@
 # Repurposed Delight
 This datapack adds support for the Farmer's Delight mod!
-Download it [here](https://github.com/pm065/RepurposedRepurposedStructures/releases/tag/FarmersDelight-v1.0).
+Download it [here](https://github.com/pm065/RepurposedRepurposedStructures/releases/tag/RepurposedDelight).
 ### DEPENDENCIES:
-- [Repurposed Structures](curseforge.com/minecraft/mc-mods/repurposed-structures)
-- [Farmer's Delight](curseforge.com/minecraft/mc-mods/farmers-delight)
+- [Repurposed Structures](https://curseforge.com/minecraft/mc-mods/repurposed-structures)
+- [Farmer's Delight](https://curseforge.com/minecraft/mc-mods/farmers-delight)
 
 ### FEATURES:
 - Villages now contain Compost Pile structures!

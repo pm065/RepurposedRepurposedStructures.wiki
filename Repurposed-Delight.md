@@ -9,9 +9,10 @@ Download it [here](https://github.com/pm065/RepurposedRepurposedStructures/relea
 - Villages now contain Compost Pile structures!
   - Compost Piles have Organic Compost, which is usually covered in mushrooms.
   - There are no villagers that work there.
+- Village fields can contain FD crops! (Except for rice, since I have no idea how to make the processor work with fluids.)
 
 ### CHANGELOG:
-#### 1.1 (upcoming)
+#### 1.1
 - Village fields now may contain Farmer's Delight crops like cabbage, onion and tomato.
 #### 1.0
 - Existence begins.

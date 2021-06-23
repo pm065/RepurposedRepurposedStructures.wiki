@@ -22,7 +22,7 @@ WARNING: THIS DATAPACK PRESUMES YOU HAVE https://github.com/TelepathicGrunt/Repu
   - Has a muddy, sticky floor! Be careful!
 - Overhauled Swamp Dungeon.
   - Now made out of mud.
-  - The mud will stick you down to the down, making fighting difficult!
+  - The mud will stick you down to the ground, making fighting difficult!
 - Added variants of Environmental's Carpenter Houses to ReStruc villages.
   - Contains a Saw, the Carpenter's workstation!
 - Added variants of Environmental's Ceramist Houses to ReStruc villages.

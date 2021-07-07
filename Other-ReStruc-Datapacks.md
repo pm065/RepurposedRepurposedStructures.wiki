@@ -53,7 +53,7 @@ Author: [znellsnorps](https://www.curseforge.com/members/znellsnorps/followers)
 
 Download link: [Here](https://www.curseforge.com/minecraft/customization/farlanders-spawn-in-warped-villages).
 
-The Farlanders mod adds several new mobs that look similar to endermen. This datapack 
+The Farlanders mod adds several new mobs that look similar to endermen. This datapack makes them spawn in RRS's warped and ender structures.
 
 ### FEATURES
 - Farlander mobs now spawn in Warped structures
